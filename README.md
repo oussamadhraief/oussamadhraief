@@ -1,3 +1,5 @@
+<img src="./github-od-logo.png" alt="OD monogram" width="88" />
+
 # Oussama Dhraief
 
 **Full-Stack Software Engineer | Frontend Specialist**
